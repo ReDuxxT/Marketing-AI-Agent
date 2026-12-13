@@ -1,0 +1,11 @@
+/output.csv
+/code.zip
+/code.previous.zip
+/log.txt
+/code/traces/
+/code/**/__pycache__/
+/code/**/*.pyc
+/agent-trace/
+/agent-trace.zip
+/chat_transcript.zip
+/submission-stage/
